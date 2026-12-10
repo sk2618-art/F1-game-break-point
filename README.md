@@ -16,6 +16,16 @@ Unity 2022.3.19f1 · URP · iOS 竖屏 · 单人开发 · 工程代号 `Break Po
 |---|---|
 | ![涂装贴花](docs/images/livery.png) | ![动态刹车线](docs/images/braking-line.png) |
 
+## 下载
+
+| 包 | 说明 |
+|---|---|
+| **[BreakPoint.ipa](https://github.com/sk2618-art/F1-game-break-point/releases/download/v0.315/BreakPoint.ipa)** | iOS 真机安装包，73MB，**未签名**。用 Xcode / AltStore / Sideloadly / TrollStore 自备 Apple ID 签名后安装（iOS 16.0+，竖屏） |
+| **源码** | 右上角 `Code → Download ZIP`，或 `git clone` 后按下面「跑起来」构建 |
+| **Mac 版** | 仓库里不含成品 `.app`，用 Unity 打开工程直接 Play，或按「跑起来」命令行出包 |
+
+ipa 里是同一个工程 Release 构建，`bundle id = com.breakpointstudio.breakpoint`，装到手机上就是演示视频里那个画面。
+
 ## 手感是怎么做的
 
 不是调参调出来的，是分层叠出来的。核心几层：
