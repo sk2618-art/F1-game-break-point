@@ -1,0 +1,28 @@
+# Unity 生成目录（不纳入版本管理）
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Builds/
+/Builds/*_BurstDebugInformation_DoNotShip/
+
+# IDE / 系统
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.suo
+*.unitypackage
+*.app
+.DS_Store
+
+# 构建与日志
+*.log
+*.symbols.zip
+crashlytics-build.properties
