@@ -1,10 +1,10 @@
-# Break Point
+# F1 Game Break Point
 
 一台单座方程式赛车的手机端赛车 Demo。目标不是完整游戏，而是把 **F1 25 / Monoposto 那种手感**用 Unity 自己实现一遍：能开、能感觉出下压力、能雨天打滑、能换档。
 
-Unity 2022.3.19f1 · URP · iOS 竖屏 · 单人开发
+Unity 2022.3.19f1 · URP · iOS 竖屏 · 单人开发 · 工程代号 `Break Point`
 
-![Break Point](docs/images/hero.png)
+![F1 Game Break Point](docs/images/hero.png)
 
 ## 截图
 
